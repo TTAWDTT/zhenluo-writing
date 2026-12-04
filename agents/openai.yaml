@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zhenluo Writing"
+  short_description: "按 Zhenluo 个人博客口径调研、规划并撰写中文技术与研究长文"
+  default_prompt: "请用 $zhenluo-writing 调研并撰写一篇中文技术博客"
